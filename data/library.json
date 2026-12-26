@@ -54,5 +54,20 @@
     "updated_at": "2026-08-11T13:59:52Z",
     "source_format": "epub",
     "has_toc": true
+  },
+  "0fc1cb228cf5": {
+    "id": "0fc1cb228cf5",
+    "title": "人生游戏 The Game Of Life",
+    "author": "Elton Tsang（曾加威）",
+    "year": null,
+    "cover_url": "/api/reader/cover/0fc1cb228cf5",
+    "page_count": 9,
+    "last_page": 1,
+    "last_position": 0.1526,
+    "imported_at": "2026-09-20T07:30:41Z",
+    "updated_at": "2026-09-21T11:48:21Z",
+    "source_format": "epub",
+    "source_filename": "地球旅馆-曾加威.epub",
+    "has_toc": true
   }
 }
